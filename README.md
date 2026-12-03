@@ -1,6 +1,6 @@
 # Cooperative functioning of voltage-gated sodium channels in lipid rafts and its role in epileptogenesis
 
-[![DOI](https://shields.io)](https://dx.doi.org/10.64898/2026.11.30.770193)
+[![DOI](https://shields.io)](http://dx.doi.org/10.64898/2026.11.30.770193)
 
 Official repository and computational model for the paper **"Cooperative functioning of voltage-gated sodium channels in lipid rafts and its role in epileptogenesis"** by Jose L. Hernandez-Caceres et al.
 
